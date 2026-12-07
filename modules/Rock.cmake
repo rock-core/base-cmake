@@ -1516,7 +1516,7 @@ function(rock_test_common TARGET_NAME)
 endfunction()
 
 function(rock_setup_boost_test TARGET_NAME)
-    find_package(Boost REQUIRED COMPONENTS unit_test_framework system)
+    find_package(Boost REQUIRED COMPONENTS unit_test_framework)
     message(STATUS "boost/test found ... building the test suite")
 
     add_definitions(-DBOOST_TEST_DYN_LINK)
